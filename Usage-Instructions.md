@@ -11,3 +11,5 @@ To use:
 
 1. Populate the dotfiles: ```config checkout```
 1. Set flag to not show all the extra stuff in your $HOME: ```config config --local status.showUntrackedFiles no```
+1. Install NeoVim: ```curl https://raw.githubusercontent.com/Shougo/neobundle.vim/master/bin/install.sh > install.sh
+sh ./install.sh```
